@@ -1,16 +1,27 @@
 ---
 meta:
-  generated_at: '2026-12-02T00:02:57Z'
+  generated_at: '2026-12-03T05:17:26Z'
   buzzsprout_feed: https://feeds.buzzsprout.com/145661.rss
   patreon_source: _episodes/*.md (import fra Patreon-RSS)
   note: 'Automatisk fuzzy-match (tittel, ev. #nr, dato, varighet). «Usikker» bør verifiseres manuelt. listen_*_episode_url: Apple via iTunes Lookup (guid/dato), Spotify ved SPOTIFY_CLIENT_ID/SECRET.'
 stats:
-  total: 655
+  total: 656
   also_free: 276
   uncertain: 21
-  patreon_only: 358
+  patreon_only: 359
   unmatched_buzzsprout: 0
 episodes:
+- slug: philipp-reiter-trail-running-captain-cd14c57c01
+  title: Philipp Reiter | Trail running captain
+  episode_url: "/episoder/philipp-reiter-trail-running-captain-cd14c57c01/"
+  date: '2026-12-03'
+  availability: patreon_only
+  match_score: 
+  buzzsprout_title: 
+  buzzsprout_pubdate: 
+  buzzsprout_url: 
+  buzzsprout_guid: 
+  buzzsprout_duration_hint_sec: 
 - slug: henriette-albon-mallorca-by-utmb-transgrancanaria-2-x-dn-05383cd1ae
   title: Henriette Albon | Mallorca by UTMB, Transgrancanaria, 2 x DNS @ UTMB og veien videre
   episode_url: "/episoder/henriette-albon-mallorca-by-utmb-transgrancanaria-2-x-dn-05383cd1ae/"
