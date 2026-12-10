@@ -1,14 +1,14 @@
 ---
 meta:
-  generated_at: '2026-12-10T10:52:46Z'
+  generated_at: '2026-12-10T21:02:03Z'
   buzzsprout_feed: https://feeds.buzzsprout.com/145661.rss
   patreon_source: _episodes/*.md (import fra Patreon-RSS)
   note: 'Automatisk fuzzy-match (tittel, ev. #nr, dato, varighet). «Usikker» bør verifiseres manuelt. listen_*_episode_url: Apple via iTunes Lookup (guid/dato), Spotify ved SPOTIFY_CLIENT_ID/SECRET.'
 stats:
   total: 657
-  also_free: 276
+  also_free: 277
   uncertain: 21
-  patreon_only: 360
+  patreon_only: 359
   unmatched_buzzsprout: 0
 episodes:
 - slug: elise-hjelset-andersen-malin-indergard-rapport-fra-lands-f461695802
@@ -26,13 +26,15 @@ episodes:
   title: Philipp Reiter | Trail running captain
   episode_url: "/episoder/philipp-reiter-trail-running-captain-cd14c57c01/"
   date: '2026-12-03'
-  availability: patreon_only
-  match_score: 
-  buzzsprout_title: 
-  buzzsprout_pubdate: 
-  buzzsprout_url: 
-  buzzsprout_guid: 
-  buzzsprout_duration_hint_sec: 
+  availability: also_free
+  match_score: 100.0
+  buzzsprout_title: "#259 - Philipp Reiter | Trail running captain"
+  buzzsprout_pubdate: '2026-12-10'
+  buzzsprout_url: https://www.buzzsprout.com/145661/episodes/20252982-259-philipp-reiter-trail-running-captain
+  buzzsprout_guid: Buzzsprout-20252982
+  buzzsprout_duration_hint_sec: 4094
+  listen_apple_episode_url: https://podcasts.apple.com/no/podcast/259-philipp-reiter-trail-running-captain/id1332829214?i=1000806768300&uo=4
+  listen_spotify_episode_url: https://open.spotify.com/episode/0UqucmaBHJq0pJlO35aaEy
 - slug: henriette-albon-mallorca-by-utmb-transgrancanaria-2-x-dn-05383cd1ae
   title: Henriette Albon | Mallorca by UTMB, Transgrancanaria, 2 x DNS @ UTMB og veien videre
   episode_url: "/episoder/henriette-albon-mallorca-by-utmb-transgrancanaria-2-x-dn-05383cd1ae/"
@@ -6070,7 +6072,6 @@ episodes:
   buzzsprout_url: https://www.buzzsprout.com/145661/episodes/3493411-97-oystein-haugen-mt-kilimanjaro-pa-under-10-timer-intro-og-outro-med-thomas-stordalen
   buzzsprout_guid: Buzzsprout-3493411
   buzzsprout_duration_hint_sec: 11616
-  listen_apple_episode_url: https://podcasts.apple.com/no/podcast/97-%C3%B8ystein-haugen-mt-kilimanjaro-p%C3%A5-under-10-timer/id1332829214?i=1000472601549&uo=4
   listen_spotify_episode_url: https://open.spotify.com/episode/20mZ3FXtbcE4M4usj9W9m2
 - slug: 96-sky-blazers-presenterer-lillo-blazecup-2020-3-trails-b1aa2cbada
   title: "#96 - Sky Blazers presenterer Lillo BlazeCup 2020 | 3 trails 1 cup"
