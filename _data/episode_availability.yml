@@ -1,16 +1,27 @@
 ---
 meta:
-  generated_at: '2026-12-16T16:08:25Z'
+  generated_at: '2026-12-17T11:48:42Z'
   buzzsprout_feed: https://feeds.buzzsprout.com/145661.rss
   patreon_source: _episodes/*.md (import fra Patreon-RSS)
   note: 'Automatisk fuzzy-match (tittel, ev. #nr, dato, varighet). «Usikker» bør verifiseres manuelt. listen_*_episode_url: Apple via iTunes Lookup (guid/dato), Spotify ved SPOTIFY_CLIENT_ID/SECRET.'
 stats:
-  total: 657
+  total: 658
   also_free: 277
   uncertain: 21
-  patreon_only: 359
+  patreon_only: 360
   unmatched_buzzsprout: 0
 episodes:
+- slug: neda-prisen-2026-arskavalkade-med-thomas-stordalen-3aa2546284
+  title: NEDA-Prisen 2026 | Årskavalkade med Thomas Stordalen
+  episode_url: "/episoder/neda-prisen-2026-arskavalkade-med-thomas-stordalen-3aa2546284/"
+  date: '2026-12-17'
+  availability: patreon_only
+  match_score: 
+  buzzsprout_title: 
+  buzzsprout_pubdate: 
+  buzzsprout_url: 
+  buzzsprout_guid: 
+  buzzsprout_duration_hint_sec: 
 - slug: elise-hjelset-andersen-malin-indergard-rapport-fra-lands-f461695802
   title: Elise Hjelset Andersen & Malin Indergård | Rapport fra landslagssamling i Romsdalen
   episode_url: "/episoder/elise-hjelset-andersen-malin-indergard-rapport-fra-lands-f461695802/"
