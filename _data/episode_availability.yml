@@ -1,16 +1,27 @@
 ---
 meta:
-  generated_at: '2026-12-22T12:51:15Z'
+  generated_at: '2026-12-23T12:30:34Z'
   buzzsprout_feed: https://feeds.buzzsprout.com/145661.rss
   patreon_source: _episodes/*.md (import fra Patreon-RSS)
   note: 'Automatisk fuzzy-match (tittel, ev. #nr, dato, varighet). «Usikker» bør verifiseres manuelt. listen_*_episode_url: Apple via iTunes Lookup (guid/dato), Spotify ved SPOTIFY_CLIENT_ID/SECRET.'
 stats:
-  total: 658
+  total: 659
   also_free: 277
   uncertain: 21
-  patreon_only: 360
+  patreon_only: 361
   unmatched_buzzsprout: 0
 episodes:
+- slug: arc-of-attrition-prepping-med-anne-sofie-pollestad-og-no-76b697d20b
+  title: Arc Of Attrition-prepping med Anne-Sofie Pollestad og noen fra den norske 2027-troppen
+  episode_url: "/episoder/arc-of-attrition-prepping-med-anne-sofie-pollestad-og-no-76b697d20b/"
+  date: '2026-12-22'
+  availability: patreon_only
+  match_score: 
+  buzzsprout_title: 
+  buzzsprout_pubdate: 
+  buzzsprout_url: 
+  buzzsprout_guid: 
+  buzzsprout_duration_hint_sec: 
 - slug: neda-prisen-2026-arskavalkade-med-thomas-stordalen-3aa2546284
   title: NEDA-Prisen 2026 | Årskavalkade med Thomas Stordalen
   episode_url: "/episoder/neda-prisen-2026-arskavalkade-med-thomas-stordalen-3aa2546284/"
