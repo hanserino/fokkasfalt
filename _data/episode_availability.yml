@@ -1,16 +1,29 @@
 ---
 meta:
-  generated_at: '2026-12-30T12:59:28Z'
+  generated_at: '2026-12-31T13:18:46Z'
   buzzsprout_feed: https://feeds.buzzsprout.com/145661.rss
   patreon_source: _episodes/*.md (import fra Patreon-RSS)
   note: 'Automatisk fuzzy-match (tittel, ev. #nr, dato, varighet). «Usikker» bør verifiseres manuelt. listen_*_episode_url: Apple via iTunes Lookup (guid/dato), Spotify ved SPOTIFY_CLIENT_ID/SECRET.'
 stats:
-  total: 659
-  also_free: 277
-  uncertain: 21
-  patreon_only: 361
+  total: 660
+  also_free: 276
+  uncertain: 22
+  patreon_only: 362
   unmatched_buzzsprout: 0
 episodes:
+- slug: henrik-rostrup-kadens-journal-issue-02-aedc088ff2
+  title: Henrik Rostrup | Kadens Journal Issue 02
+  episode_url: "/episoder/henrik-rostrup-kadens-journal-issue-02-aedc088ff2/"
+  date: '2026-12-31'
+  availability: uncertain
+  match_score: 57.9
+  buzzsprout_title: "#253 - Kadens Journal Issue 01"
+  buzzsprout_pubdate: '2026-06-08'
+  buzzsprout_url: https://www.buzzsprout.com/145661/episodes/19310966-253-kadens-journal-issue-01
+  buzzsprout_guid: Buzzsprout-19310966
+  buzzsprout_duration_hint_sec: 6167
+  listen_apple_episode_url: https://podcasts.apple.com/no/podcast/253-kadens-journal-issue-01/id1332829214?i=1000771648749&uo=4
+  listen_spotify_episode_url: https://open.spotify.com/episode/1ZWxBMa8kZX8wPjhfqnwH1
 - slug: arc-of-attrition-prepping-med-anne-sofie-pollestad-og-no-76b697d20b
   title: Arc Of Attrition-prepping med Anne-Sofie Pollestad og noen fra den norske 2027-troppen
   episode_url: "/episoder/arc-of-attrition-prepping-med-anne-sofie-pollestad-og-no-76b697d20b/"
@@ -405,15 +418,13 @@ episodes:
   title: "#253 - Kadens Journal Issue 01"
   episode_url: "/episoder/253-kadens-journal-issue-01-90f0b0cd6f/"
   date: '2026-06-08'
-  availability: also_free
-  match_score: 100.0
-  buzzsprout_title: "#253 - Kadens Journal Issue 01"
-  buzzsprout_pubdate: '2026-06-08'
-  buzzsprout_url: https://www.buzzsprout.com/145661/episodes/19310966-253-kadens-journal-issue-01
-  buzzsprout_guid: Buzzsprout-19310966
-  buzzsprout_duration_hint_sec: 6167
-  listen_apple_episode_url: https://podcasts.apple.com/no/podcast/253-kadens-journal-issue-01/id1332829214?i=1000771648749&uo=4
-  listen_spotify_episode_url: https://open.spotify.com/episode/1ZWxBMa8kZX8wPjhfqnwH1
+  availability: patreon_only
+  match_score: 
+  buzzsprout_title: 
+  buzzsprout_pubdate: 
+  buzzsprout_url: 
+  buzzsprout_guid: 
+  buzzsprout_duration_hint_sec: 
 - slug: astrid-nome-bli-kjent-med-en-fokk-asfalter-017-46c7934823
   title: Astrid Nome | Bli kjent med en Føkk Asfalter 017
   episode_url: "/episoder/astrid-nome-bli-kjent-med-en-fokk-asfalter-017-46c7934823/"
